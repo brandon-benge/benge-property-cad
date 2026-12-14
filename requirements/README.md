@@ -42,7 +42,17 @@ materials inventory and layered wall builder; same dependencies) the same way. O
 dependencies) the same way. On 2026-11-21 all four moved to `python-cad-tools==0.1.33` (python-cad-tools#13 lengths in feet, #14 loading overlay; same
 dependencies) the same way. On 2026-12-01 all four moved to `python-cad-tools==0.1.34` (viewer model snapshots for Hosted
 messages, makeitours#294; same dependencies) the same way. On 2026-12-03 all four moved to `python-cad-tools==0.1.35`
-(exported bytes parsed once per process, python-cad-tools#21; same dependencies) the same way. The matching sandbox
+(exported bytes parsed once per process, python-cad-tools#21; same dependencies) the same way. On 2026-12-04 all four moved to `python-cad-tools==0.1.36`
+(the viewer server holds a browser's burst in its listen queue; same dependencies) the same way. On 2026-12-04 all four moved to `python-cad-tools==0.1.37`
+(the Captured view sheet lists what to do first, python-cad-tools#24; same dependencies) the same way. On 2026-12-05 all four moved to `python-cad-tools==0.1.38`
+(hash-only verify for prepare-site and per-format build timings, makeitours-data-plane#746; same dependencies) the same way. On 2026-12-05 all four moved to `python-cad-tools==0.1.39`
+(viewer compass and floating control pill, makeitours-data-plane#751; same dependencies) the same way. On 2026-12-07 all four moved to `python-cad-tools==0.1.40`
+(Properties name tags the element in the app's message and plain accessible names on the capture sheet, python-cad-tools#33 and #32; same dependencies) the same way. On 2026-12-08 all four moved to `python-cad-tools==0.1.41`
+(the snapshot step's Add to my message button has an explicit accessible name, python-cad-tools#32; same dependencies) the same way. On 2026-12-09 all four moved to `python-cad-tools==0.1.42`
+(the capture sheet's caption box and choice inputs have explicit names, python-cad-tools#32; same dependencies) the same way. Later on 2026-12-09 all four moved to `python-cad-tools==0.1.43`
+(the viewer's Properties panel shows only with a selection and closes with ×, python-cad-tools#37; same dependencies) the same way. On 2026-12-10 all four moved to `python-cad-tools==0.1.44`
+(download links carry the file's name, python-cad-tools#40; same dependencies) the same way. Later on 2026-12-10 all four moved to `python-cad-tools==0.1.45`
+(the viewer skips names while orbiting and panning; same dependencies) the same way. The matching sandbox
 image must consume this released lock before hosted builds use it. To regenerate:
 export the image's versions (`docker run --platform linux/amd64 <image> pip
 list --format=freeze`, minus `pip`, `setuptools`, `wheel` and
