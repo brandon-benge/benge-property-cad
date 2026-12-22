@@ -108,7 +108,7 @@ SWING_SET_SWING_SEAT_THICKNESS = 1.25 * INCH
 SWING_SET_SWING_SEAT_HEIGHT = 24 * INCH
 SWING_SET_SWING_CHAIN_DIAMETER = 0.5 * INCH
 SWING_SET_SWING_SEAT_SPACING = 3 * FOOT
-SWING_SET_HARDWARE_COLOR = (0.20, 0.20, 0.22)
+SWING_SET_HARDWARE_COLOR = (0.12, 0.12, 0.14)
 
 # Evergreen tree line on the positive-X side of the yard.  Tree centers start
 # at y=0 and continue toward negative Y at an exact 4ft pitch; the final center
